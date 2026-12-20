@@ -1,0 +1,7 @@
+job_role,required_skills,description
+Python Developer,python django flask sql git,Develop Python applications and backend services
+Data Analyst,python sql excel pandas power bi,Analyze data and create reports
+Machine Learning Engineer,python machine learning deep learning numpy pandas tensorflow,Build and deploy machine learning models
+Web Developer,html css javascript python flask,Develop responsive websites and web applications
+AI Engineer,python machine learning deep learning tensorflow numpy,Develop artificial intelligence applications
+Data Scientist,python statistics machine learning pandas sql,Analyze complex data and build predictive models
